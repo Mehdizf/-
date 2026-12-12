@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.AquaponicsMotorTimer" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#00695C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#0277BD</item>
+        <item name="android:statusBarColor">#004D40</item>
+    </style>
+</resources>
