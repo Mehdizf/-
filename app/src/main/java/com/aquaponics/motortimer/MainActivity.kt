@@ -12,7 +12,6 @@ import android.os.Build
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
-import android.view.View
 import android.widget.*
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AlertDialog
@@ -190,11 +189,11 @@ class MainActivity : AppCompatActivity() {
 
     private fun updateModeVisibility(isTest: Boolean) {
         if (isTest) {
-            layoutNormalOff.visibility = View.GONE
-            layoutTestOff.visibility = View.VISIBLE
+            layoutNormalOff.visibility = android.view.View.GONE
+            layoutTestOff.visibility = android.view.View.VISIBLE
         } else {
-            layoutNormalOff.visibility = View.VISIBLE
-            layoutTestOff.visibility = View.GONE
+            layoutNormalOff.visibility = android.view.View.VISIBLE
+            layoutTestOff.visibility = android.view.View.GONE
         }
     }
 
@@ -244,8 +243,7 @@ class MainActivity : AppCompatActivity() {
         updateSpeedLabel(speedPct)
 
         if (lastSummary.isNotEmpty()) {
-            showSaveBanner("آخرین تنظیمات ذخیره‌شده ($lastTime):
-$lastSummary", true)
+            showSaveBanner("آخرین تنظیمات ذخیره‌شده ($lastTime):\n$lastSummary", true)
         }
     }
 
@@ -395,16 +393,13 @@ $lastSummary", true)
                         .apply()
 
                     showSaveBanner(
-                        "✓ تایید نهایی ذخیره در حافظه آردوینو و گوشی ($timeStamp)
-$lastSentSummary",
+                        "✓ تایید نهایی ذخیره در حافظه آردوینو و گوشی ($timeStamp)\n$lastSentSummary",
                         true
                     )
 
                     AlertDialog.Builder(this)
                         .setTitle("تایید ذخیره تغییرات")
-                        .setMessage("تنظیمات جدید (زمان‌بندی و سرعت موتور) با موفقیت در حافظه آردوینو و گوشی ذخیره شد.
-
-$lastSentSummary")
+                        .setMessage("تنظیمات جدید (زمان‌بندی و سرعت موتور) با موفقیت در حافظه آردوینو و گوشی ذخیره شد.\n\n$lastSentSummary")
                         .setPositiveButton("باشه", null)
                         .show()
                 }

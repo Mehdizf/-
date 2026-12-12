@@ -1,5 +1,6 @@
 package com.aquaponics.motortimer
 
+import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.*
 import android.util.AttributeSet
